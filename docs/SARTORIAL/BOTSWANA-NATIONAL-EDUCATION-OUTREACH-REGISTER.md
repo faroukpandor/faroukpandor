@@ -180,3 +180,8 @@ The Statistics Botswana education publications index also lists a 2024 tertiary 
 ### Gmail delivery verification
 
 A Gmail search of the 16 December outreach threads found 11 relevant threads: ten outgoing request threads and one delivery-status notification. The message to Dawn Bell Academy at info@dba.ac.bw bounced with 550 5.1.1 “address not found” / account unavailable. Mark this recipient as **undelivered** and verify an alternate official channel before retrying. The remaining ten request threads show sent messages, not substantive replies. No institution or government response is yet confirmed.
+
+
+## School contact and uniform evidence leads
+
+Additional current official contact routes and published uniform-supply arrangements for Maru-a-Pula, Westwood, Hillcrest, Legae Academy, Clifton, Enko Botho, Matshwane and Emerald are recorded in [BOTSWANA-SCHOOL-CONTACT-AND-UNIFORM-EVIDENCE-LEADS-2026-12-16.md](BOTSWANA-SCHOOL-CONTACT-AND-UNIFORM-EVIDENCE-LEADS-2026-12-16.md). This source also distinguishes school-operated uniform shops, incumbent retailers and open-market items, and records that a further Gmail send attempt was rate-limited and is not confirmed as sent.
