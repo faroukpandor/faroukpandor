@@ -165,3 +165,18 @@ Suggested fields:
 ## Current limitation
 
 As at 16 December 2026, the publicly discoverable official school-by-school directories found in this research are dated 2020 (public schools) and 2023 (private schools). The 2026 public-school figure is an aggregate count, not a full list. Therefore, the complete current national school directory and full set of current school uniform items remain pending official data and direct school confirmations.
+
+
+## Additional research update — 16 December 2026
+
+A separate prospect register has now been created with the full 2023 Ministry-published private-school baseline: 87 private primary entries and 63 private secondary entries, plus the four waiver entries and an ISAB 34-member discovery snapshot. It includes names, regions/locations and registration numbers as published, with explicit historic-data caveats and verification rules.
+
+See [BOTSWANA-PRIVATE-SCHOOL-LEAD-REGISTER-2026-12-16.md](BOTSWANA-PRIVATE-SCHOOL-LEAD-REGISTER-2026-12-16.md).
+
+Statistics Botswana's Primary Education Stats Brief 2022 (published June 2026, based on the 2022 annual school census) records 847 primary schools: 767 government and 80 private; total primary enrolment was 379,676, including 28,448 private-school learners. This is a 2022 census baseline, not a live 2026 count. Source: https://www.statsbots.org.bw/sites/default/files/publications/Primary%20Education%20Stats%20Brief%202022.pdf
+
+The Statistics Botswana education publications index also lists a 2024 tertiary education statistics report released January 2026 and 2021/2022 primary/secondary briefs released in 2026: https://www.statsbots.org.bw/publication-by-sector/education
+
+### Gmail delivery verification
+
+A Gmail search of the 16 December outreach threads found 11 relevant threads: ten outgoing request threads and one delivery-status notification. The message to Dawn Bell Academy at info@dba.ac.bw bounced with 550 5.1.1 “address not found” / account unavailable. Mark this recipient as **undelivered** and verify an alternate official channel before retrying. The remaining ten request threads show sent messages, not substantive replies. No institution or government response is yet confirmed.
