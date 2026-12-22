@@ -72,6 +72,11 @@ Deleting files does not remove them from history. The owner must decide on remed
 - **Pages source not switched.** The session token gets HTTP 403 on `PUT`/`POST /repos/faroukpandor/faroukpandor/pages`, even with admin permission on the repo. The owner must set Settings → Pages → Source = **GitHub Actions** in the web UI (https://github.com/faroukpandor/faroukpandor/settings/pages). Until then the deploy job on `master` succeeds but the Pages build stays legacy.
 - **Check after switching:** the "Build and deploy site" workflow on `master` should deploy the `dist/` artifact; then verify https://faroukpandor.github.io/faroukpandor/ (or the custom path if the repo is renamed).
 
+### Status update — 2026-12-22 (live page and Phase B)
+
+- **The project Pages site now shows this repo's README** (legacy build of `master` renders root Markdown). The README contains no personal data, but it is public. Its link to `docs/HANDOVER.html` will not resolve on legacy Pages. Switching the Pages source to GitHub Actions (§ above) fixes this.
+- **Phase B is fully scoped:** 198 internal paths (docs/, templates/, data/ and three root standards files) are listed in `private/purge-site-PHASE-B-FULL.txt`. A dry run removes them and leaves no personal files, but drops history from 688 to about 222 commits. That is a decision for the owner, and it stays on hold until a private copy is confirmed.
+
 ### Status update — 2026-12-22 (history cleanup)
 
 - **Dry runs done (not pushed):** `git filter-repo` on local mirror copies removes all personal-document paths from every branch. Public site: 688 → 685 commits. Working repo: 531 → 509 commits. Both pass `fsck` and show no sensitive paths afterwards.
