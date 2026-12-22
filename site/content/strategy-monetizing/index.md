@@ -2,10 +2,11 @@
 title: "Strategy for Monetizing Passions"
 date: 2025-01-09
 draft: false
-menu:
-  main:
-    weight: 1
+description: "Historical 2025 strategy document. Not evidence of current operations or ownership."
 ---
+
+> **Status: HISTORICAL (2025).** This is a past strategy document. Its ideas are not evidence of current operations, enterprises or ownership.
+
 
 ## 1. Strategic Monetization of Passions and Income Streams
 

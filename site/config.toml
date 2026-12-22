@@ -1,9 +1,12 @@
-baseurl = "/"
-languageCode = "en-us"
-languageLang = "en"
+# Hugo configuration for faroukpandor.github.io (static, no JavaScript build step)
+baseURL = "https://faroukpandor.github.io/"
+relativeURLs = true
+languageCode = "en-GB"
 title = "Farouk Pandor"
-
-# RSS, categories and tags disabled for an easy start
-# See configuration options for more details: 
-# https://gohugo.io/getting-started/configuration/#toml-configuration
 disableKinds = ["RSS", "taxonomy", "taxonomyTerm"]
+
+[params]
+  description = "Professional and enterprise portfolio of Farouk Pandor. In development: claims are published only once evidence-checked."
+
+[markup.goldmark.renderer]
+  unsafe = false
