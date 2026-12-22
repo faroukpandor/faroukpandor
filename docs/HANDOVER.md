@@ -66,6 +66,14 @@ Deleting files does not remove them from history. The owner must decide on remed
 
 ---
 
+### Status update — 2026-12-22 (history cleanup)
+
+- **Dry runs done (not pushed):** `git filter-repo` on local mirror copies removes all personal-document paths from every branch. Public site: 688 → 685 commits. Working repo: 531 → 509 commits. Both pass `fsck` and show no sensitive paths afterwards.
+- **Not yet done:** the force-push to `faroukpandor/faroukpandor.github.io` and `faroukpandor/faroukpandor`. The agent may only push to this working branch, so the owner or an authorised operator must run the runbook.
+- **Runbook and path lists:** kept privately in `private/HISTORY-CLEANUP-RUNBOOK.md` (not in git). Phase A removes personal documents. Phase B (internal operations and evidence records on the public site) is on hold until a copy is confirmed in the private store.
+- **Also required after the force-push:** a GitHub Support request to purge cached views and `refs/pull/*`, since the public site has about 15 open PRs.
+- **Private store:** still to be created. Suggested: a new private repo `faroukpandor/farouk-private-records`, or `faroukpandor/fpcc` if it is accessible.
+
 ## 6. Where sensitive material lives (not in git)
 
 - `private/` (git-ignored, sandbox only): the moved SARTORIAL and PERSONAL-BRAND docs, the restored reference letter PDF, and a private handover file with the outreach log and contact details. **This folder exists only in the agent sandbox workspace and is not backed up.** Move it to a private repo or the `fpcc` control centre. Do not commit it to any public repo.
