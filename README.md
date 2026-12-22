@@ -27,6 +27,10 @@ Every substantive claim needs an evidence status: VERIFIED, DOCUMENTED, SELF-REP
 
 Personal records, professional records and school/business registers are **not** stored in this public repository. They live in a git-ignored `private/` folder, or in a separate private repository. Never commit personal contact details, supplier quotations or confidential commercial terms here.
 
+## Handover
+
+See [docs/HANDOVER.md](docs/HANDOVER.md) for the state of the work, the repo map, decisions needed, and what an agent cannot do.
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE). Originally derived from the Victor Hugo boilerplate (deprecated upstream); the scaffold has been removed.
