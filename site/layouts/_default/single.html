@@ -1,5 +1,7 @@
-{{ define "main" }} {{ $section := .Site.GetPage "section" .Section }}
+{{ define "main" }}
 <article class="content">
-  <main>{{- .Content -}}</main>
+  <h1>{{ .Title }}</h1>
+  {{ with .Date }}<p class="meta">Dated {{ .Format "2 January 2006" }}</p>{{ end }}
+  {{ .Content }}
 </article>
 {{ end }}

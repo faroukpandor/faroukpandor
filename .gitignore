@@ -1,3 +1,10 @@
-node_modules/
+# Build output
 dist/
-site/data/webpack.json
+site/resources/_gen/
+resources/_gen/
+.hugo_build.lock
+
+# Sensitive or personal material: never committed (see README)
+private/
+
+.DS_Store
